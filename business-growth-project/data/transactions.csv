@@ -1,0 +1,4 @@
+transaction_id,business_id,amount,date,category
+1,101,150.50,2025-01-01,Sales
+2,102,200.00,2025-01-01,Services
+3,101,175.25,2025-01-02,Sales
